@@ -51,6 +51,11 @@ export const skillGroups = [
     items: ['PostgreSQL (Neon)', 'MySQL', 'SQLite', 'Drizzle ORM', 'Knex'],
   },
   {
+    id: 'ai',
+    labelKey: 'skills_cat_ai',
+    items: ['Gemini API', 'OpenRouter', 'OpenAI-compatible API', 'JSON mode + Zod'],
+  },
+  {
     id: 'tests',
     labelKey: 'skills_cat_tests',
     items: ['Vitest', 'jsdom', 'GitHub Actions'],

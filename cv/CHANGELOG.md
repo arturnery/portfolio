@@ -57,6 +57,9 @@ não sobrevivem bem a "me dá um exemplo" daqui a três meses; estão no README.
   Recharts.
 - Captura nova (`6.webp`, 1280×934 como as demais) do formulário "Confira o
   lançamento 1 de 2", logo depois da tela de login no carrossel.
+- Resumo (`src/i18n/translations.js`, pt e en) ganhou "APIs de LLM", como no CV.
+- Skills (`src/data/skills.js`) ganhou o grupo "IA / LLM" (rótulo `skills_cat_ai`
+  nos dois idiomas), espelhando a linha nova de Habilidades Técnicas.
 
 ---
 
