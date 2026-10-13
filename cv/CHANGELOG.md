@@ -7,7 +7,8 @@ Cada entrada responde três coisas: **o que mudou**, **de onde veio a informaç�
 (porque toda afirmação do CV tem que sobreviver a "me dá um exemplo") e **o que
 isso exige no site**.
 
-Estado do PDF: **2 páginas**, com 4pt de folga no fim da página 2. Qualquer
+Estado do PDF: **2 páginas**, com cerca de 3pt de folga no fim da página 2 (o texto
+termina 34pt acima da borda, e a margem inferior é de 31pt). Qualquer
 adição a partir daqui empurra para a terceira página e exige corte em outro
 lugar. Medir antes de decidir o que cortar:
 
@@ -15,6 +16,47 @@ lugar. Medir antes de decidir o que cortar:
 npm run cv
 pdftotext -bbox public/cv/Artur-Matoso-Nery-CV.pdf - | grep -o 'yMax="[0-9.]*"' | ...
 ```
+
+---
+
+## 2026-10-13
+
+### Airdrop Tracker: integração com LLM
+
+**No CV:** o bloco do Airdrop Tracker ganhou dois bullets sobre a integração com
+LLM (lançamento por linguagem natural, com a saída do modelo tratada como
+entrada não confiável e gravação sob confirmação; e a consulta em paralelo a dois
+provedores, motivada pela instabilidade medida do plano gratuito). Para continuar
+em 6 bullets, juntei o do documento de arquitetura com o do livro-razão, e o das
+três fronteiras com o da stack. Números atualizados: 14 para 19 tabelas, 159 para
+358 testes no projeto, 403 para 602 testes entre projetos. Entraram "APIs de LLM"
+no resumo e a linha "IA / LLM" em Habilidades Técnicas, porque várias vagas pedem
+integração com API de LLM pelo nome.
+
+**De onde veio:** 358 testes e 19 tabelas conferidos rodando a suíte e contando
+`pgTable` em `db/schema.ts` do airdrop-tracker. A faixa de 2 a 58 s e "quatro de
+sete modelos sobrecarregados" vêm de medições feitas durante a implementação,
+registradas no `DEVLOG.md` (Marco 50) e no README. Os 602 somam 358 + 108
+(Level Cripto PRO) + 136 (Venda do Dia), estes dois sem alteração. Commits de
+origem no airdrop-tracker: `02e0396` até `7003326`.
+
+**Cortes para caber em 2 páginas:** saiu a linha "Conceitos" de Habilidades
+(repetia o que os bullets já mostram); "SSH/SCP" saiu de DevOps (segue no bullet
+do EcoBot); a linha de desenvolvimento assistido por IA ficou mais curta e
+deixou de citar a contagem do catálogo de padrões de defeito, que cresceu e
+envelheceria de novo.
+
+**Deixado de fora:** os nomes dos modelos (Gemini 3.5 Flash Lite, Nemotron) e os
+limites de uso (30 por pessoa, 300 no total). São configuração, mudam sem aviso e
+não sobrevivem bem a "me dá um exemplo" daqui a três meses; estão no README.
+
+**No site:** feito, em `src/data/projects.js`.
+- Descrição do card (pt 192, en 183 caracteres) passou a citar os lançamentos em
+  linguagem natural interpretados por IA.
+- Tags: entraram Gemini API e OpenRouter; saíram React (implícito no Next.js) e
+  Recharts.
+- Captura nova (`6.webp`, 1280×934 como as demais) do formulário "Confira o
+  lançamento 1 de 2", logo depois da tela de login no carrossel.
 
 ---
 

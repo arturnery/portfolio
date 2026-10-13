@@ -44,18 +44,20 @@ export const projects = [
       en: 'Airdrop Tracker',
     },
     descricao: {
-      pt: 'Fui contratado pela Level Cripto para desenvolver uma ferramenta de controle financeiro de airdrops: registra aportes, tarefas, pontos e retornos por projeto e carteira, com dados isolados por usuário.',
-      en: 'I was hired by Level Cripto to build a financial control tool for crypto airdrops: it tracks deposits, tasks, points and returns per project and wallet, with per-user data isolation.',
+      pt: 'Fui contratado pela Level Cripto para criar uma ferramenta de controle financeiro de airdrops, com dados isolados por usuário e lançamentos escritos em linguagem natural, interpretados por IA.',
+      en: 'I was hired by Level Cripto to build a financial control tool for crypto airdrops, with per-user data isolation and transactions written in plain language, then interpreted by an LLM.',
     },
-    stack: ['Next.js', 'React', 'TypeScript', 'Tailwind', 'PostgreSQL', 'Drizzle ORM', 'Auth.js', 'Recharts'],
+    stack: ['Next.js', 'TypeScript', 'Tailwind', 'PostgreSQL', 'Drizzle ORM', 'Auth.js', 'Gemini API', 'OpenRouter'],
     categoria: 'freelance',
     destaque: true,
     repoUrl: 'https://github.com/arturnery/airdrop-tracker',
     demoUrl: 'https://lvl-airdrop.vercel.app',
     autoplay: true, // carrossel passa sozinho (pausa no hover/foco, respeita reduce-motion)
-    // 5 telas do app: login, visão geral, projetos, contas e histórico.
+    // 6 telas do app: login, lançamento por IA, visão geral, projetos, contas e
+    // histórico. A da IA vem logo depois do login por ser o diferencial do projeto.
     imagens: [
       '/images/projects/airdrop-tracker/1.webp',
+      '/images/projects/airdrop-tracker/6.webp',
       '/images/projects/airdrop-tracker/2.webp',
       '/images/projects/airdrop-tracker/3.webp',
       '/images/projects/airdrop-tracker/4.webp',

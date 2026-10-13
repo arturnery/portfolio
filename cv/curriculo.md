@@ -11,7 +11,7 @@ Portfólio: https://arturnery.vercel.app
 
 ## Resumo Profissional
 
-Desenvolvedor Full Stack com foco em TypeScript, React/Next.js e Node.js, com experiência prática construindo aplicações completas, da modelagem do banco ao deploy em produção. Como freelancer, entreguei três projetos em produção para o mesmo cliente, trabalhando com type-safety end-to-end (tRPC + Zod), bancos serverless, testes automatizados com Vitest e infraestrutura própria (Vercel, Docker em VM Linux). Busco minha primeira oportunidade como desenvolvedor júnior, para contribuir em times de produto e evoluir em boas práticas, code review e desenvolvimento colaborativo.
+Desenvolvedor Full Stack com foco em TypeScript, React/Next.js e Node.js, com experiência prática construindo aplicações completas, da modelagem do banco ao deploy em produção. Como freelancer, entreguei três projetos em produção para o mesmo cliente, trabalhando com type-safety end-to-end (tRPC + Zod), bancos serverless, APIs de LLM, testes automatizados com Vitest e infraestrutura própria (Vercel, Docker em VM Linux). Busco minha primeira oportunidade como desenvolvedor júnior, para contribuir em times de produto e evoluir em boas práticas, code review e desenvolvimento colaborativo.
 
 ---
 
@@ -24,12 +24,12 @@ Cliente recorrente: **Level Cripto**. Três projetos entregues para o mesmo clie
 **Airdrop Tracker**: aplicação multiusuário de controle financeiro, em produção
 Demo: https://lvl-airdrop.vercel.app · Repositório: https://github.com/arturnery/airdrop-tracker
 
-- Recebi do cliente o problema, não a solução: a comunidade controlava o farming de airdrops em planilhas e não conseguia responder quanto tinha investido nem qual era o retorno real. Levantei os requisitos, modelei o domínio e escolhi a stack sozinho.
-- Escrevi o documento de arquitetura antes de implementar, mapeando as três limitações estruturais da planilha: a conta era texto redigitado a cada linha e não uma entidade, depósito e foto de saldo dividiam a mesma coluna (o que tornava todo somatório incorreto) e um único campo de status significava tanto tarefa pendente quanto airdrop não recebido.
-- Resolvi modelando o domínio como livro-razão: aportes, rendimentos, retiradas e taxas são lançamentos datados e o saldo passa a ser resultado calculado, assumindo em troca que toda variação precisa ser lançada.
-- Organizei o código em três fronteiras explícitas: leitura isolada em consultas dedicadas, escrita concentrada em Server Actions validadas com Zod e cálculo financeiro em funções puras, sem acesso ao banco.
-- Construí em Next.js 16 (App Router, Server Components), TypeScript em modo strict, PostgreSQL serverless (Neon) e Drizzle ORM com migrations versionadas sobre 14 tabelas, com autenticação Auth.js (Credentials + JWT), aprovação manual de cadastro e isolamento de dados por usuário.
-- Cobri as funções de cálculo financeiro com 159 testes automatizados em Vitest, viabilizados por elas serem puras.
+- Recebi do cliente o problema, não a solução: a comunidade controlava o farming de airdrops em planilhas sem saber quanto tinha investido nem o retorno real. Levantei os requisitos, modelei o domínio e escolhi a stack.
+- Escrevi o documento de arquitetura antes de implementar. A planilha misturava depósito e foto de saldo na mesma coluna, o que tornava todo somatório incorreto, então modelei o domínio como livro-razão: o saldo passa a ser resultado calculado dos lançamentos, assumindo em troca que toda variação precisa ser lançada.
+- Construí em Next.js 16 (App Router, Server Components), TypeScript strict, PostgreSQL serverless (Neon) e Drizzle ORM sobre 19 tabelas, com Auth.js, aprovação manual de cadastro e isolamento por usuário, em três fronteiras: leitura em consultas dedicadas, escrita em Server Actions validadas com Zod e cálculo financeiro em funções puras.
+- Integrei um LLM para lançamento por linguagem natural ("retirei $70 da Lighter e depositei na Variational" vira dois lançamentos preenchidos), tratando a saída do modelo como entrada não confiável, validada contra os dados reais, e mantendo a gravação sob confirmação humana.
+- Medi a instabilidade do plano gratuito (2 a 58 s na mesma chamada) e passei a consultar dois provedores em paralelo (Gemini e OpenRouter, API no formato da OpenAI, sem SDK), com classificação de falha e teto de custo, já que a demo é pública.
+- Escrevi 358 testes em Vitest, incluindo a integração com LLM simulando provedor sobrecarregado, travado ou respondendo lixo, viabilizados por cálculo e conferência viverem em funções puras.
 
 **Level Cripto PRO**: landing page full stack em produção
 Projeto: https://www.levelcripto.com.br/ · Repositório: https://github.com/arturnery/LevelCriptoPRO
@@ -90,10 +90,10 @@ Demo: https://foodexplorerrs.netlify.app · Repositório: https://github.com/art
 - **Frontend:** React, Next.js (App Router, Server Components), Vite, TailwindCSS, Radix UI / Shadcn, Styled-components, CSS Modules, PWA / Service Worker, acessibilidade (WCAG AA)
 - **Backend:** Node.js, Express, tRPC, Server Actions, Zod, JWT (jose), Auth.js, bcrypt, Python (discord.py, BeautifulSoup4)
 - **Banco de Dados:** PostgreSQL (Neon serverless), MySQL, SQLite, Drizzle ORM (migrations versionadas), Knex
-- **Testes:** Vitest (403 testes escritos entre projetos), jsdom, GitHub Actions
-- **DevOps / Deploy:** Docker (docker-compose, volumes, restart policy), Vercel, Oracle Cloud (VM Linux), Git/GitHub, esbuild, SSH/SCP
-- **Desenvolvimento assistido por IA:** Claude Code no fluxo diário para implementação, testes e refatoração, com instruções de agente versionadas por projeto, catálogo próprio de 39 padrões de defeito, e revisão crítica de todo código gerado antes do commit
-- **Conceitos:** type-safety end-to-end, arquitetura serverless, modelagem de dados, autenticação e isolamento por usuário, deploy em produção
+- **IA / LLM:** APIs de LLM (Gemini, OpenRouter, formato OpenAI), saída estruturada validada com Zod, fallback de provedor
+- **Testes:** Vitest (602 testes escritos entre projetos), jsdom, GitHub Actions
+- **DevOps / Deploy:** Docker (docker-compose, volumes, restart policy), Vercel, Oracle Cloud (VM Linux), Git/GitHub, esbuild
+- **Desenvolvimento assistido por IA:** Claude Code no dia a dia, com instruções de agente versionadas por projeto, catálogo próprio de padrões de defeito e revisão de todo código gerado antes do commit
 
 ---
 
