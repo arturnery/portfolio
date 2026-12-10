@@ -19,6 +19,45 @@ pdftotext -bbox public/cv/Artur-Matoso-Nery-CV.pdf - | grep -o 'yMax="[0-9.]*"' 
 
 ---
 
+## 2026-12-09
+
+### Airdrop Tracker vira Level Pro, com código privado e repositório de apresentação
+
+**No CV:** o bloco passou a se chamar Level Pro, o nome que a ferramenta recebeu
+ao virar a plataforma da comunidade (controle financeiro, avisos com IA e trade).
+O repositório de código ficou privado, então o link agora vai para o case público
+(`github.com/arturnery/level-pro-case`) e a demo para `level-pro-app.vercel.app`.
+Os dois bullets de LLM foram reescritos: um cobre os quatro fluxos com IA
+(lançamento por frase, leitura de print, avisos e post do X) sob a mesma regra de
+conferência, com a checagem de fatos contra o texto de origem; o outro junta a
+disputa entre provedores com o "treino" dos avisos como memória no prompt, sem
+fine-tuning. Números: 19 para 29 tabelas, 358 para 564 testes no projeto, 602
+para 808 entre projetos, e entraram os 8 testes E2E em Playwright no CI. Continua
+em 6 bullets e em 2 páginas, com a mesma folga de cerca de 3pt.
+
+**De onde veio:** 564 testes rodando `npx vitest run` no projeto (39 arquivos);
+29 tabelas contando `pgTable(` em `db/schema.ts`; 8 testes E2E contando `test(`
+em `e2e/*.spec.ts`. Os 808 somam 564 + 108 (Level Cripto PRO) + 136 (Venda do
+Dia), estes dois sem alteração. A checagem de fatos e a memória da IA estão no
+README do case e no `ARCHITECTURE.md` §24 do projeto.
+
+**Deixado de fora:** a janela de avisos pendentes e o post de resultado no X.
+São funcionalidade de produto, não decisão técnica, e o bloco já está no limite
+de bullets e de espaço. Estão no README do case e no card.
+
+**No site:** feito.
+- `src/data/projects.js`: título "Level Pro", descrição nova (pt 194, en 184
+  caracteres), tag Playwright, `repoUrl` para o case e `demoUrl` para o endereço
+  novo. O `id` e a pasta de imagens continuam `airdrop-tracker`, para não quebrar
+  nada que aponte para eles.
+- Capturas 1 a 5 refeitas em 1280×934 (as antigas mostravam a marca "LVL
+  Airdrops" e a interface de agosto), e duas novas: `7.webp` (mural de avisos) e
+  `8.webp` (post do X escolhido pela IA). O carrossel abre com login e as três
+  telas de IA.
+- `src/data/experience.js` (pt e en): a linha do projeto usa o nome novo.
+
+---
+
 ## 2026-10-13
 
 ### Airdrop Tracker: integração com LLM

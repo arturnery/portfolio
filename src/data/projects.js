@@ -40,24 +40,29 @@ export const projects = [
   {
     id: 'airdrop-tracker',
     titulo: {
-      pt: 'Airdrop Tracker',
-      en: 'Airdrop Tracker',
+      pt: 'Level Pro',
+      en: 'Level Pro',
     },
     descricao: {
-      pt: 'Fui contratado pela Level Cripto para criar uma ferramenta de controle financeiro de airdrops, com dados isolados por usuário e lançamentos escritos em linguagem natural, interpretados por IA.',
-      en: 'I was hired by Level Cripto to build a financial control tool for crypto airdrops, with per-user data isolation and transactions written in plain language, then interpreted by an LLM.',
+      pt: 'Fui contratado pela Level Cripto para criar a plataforma da comunidade: controle financeiro de airdrops com lançamentos em linguagem natural, mural de avisos escrito por IA e operações de trade.',
+      en: 'I was hired by Level Cripto to build their community platform: financial tracking for crypto airdrops with plain-language entries, an AI-written announcement board and trade calls.',
     },
-    stack: ['Next.js', 'TypeScript', 'Tailwind', 'PostgreSQL', 'Drizzle ORM', 'Auth.js', 'Gemini API', 'OpenRouter'],
+    stack: ['Next.js', 'TypeScript', 'Tailwind', 'PostgreSQL', 'Drizzle ORM', 'Auth.js', 'Gemini API', 'OpenRouter', 'Playwright'],
     categoria: 'freelance',
     destaque: true,
-    repoUrl: 'https://github.com/arturnery/airdrop-tracker',
-    demoUrl: 'https://lvl-airdrop.vercel.app',
+    // O código é privado (trabalho para cliente em uso): o link vai para o
+    // repositório de apresentação, com README, decisões técnicas e telas.
+    repoUrl: 'https://github.com/arturnery/level-pro-case',
+    demoUrl: 'https://level-pro-app.vercel.app',
     autoplay: true, // carrossel passa sozinho (pausa no hover/foco, respeita reduce-motion)
-    // 6 telas do app: login, lançamento por IA, visão geral, projetos, contas e
-    // histórico. A da IA vem logo depois do login por ser o diferencial do projeto.
+    // 8 telas: login, lançamento por IA, mural de avisos, post do X escolhido
+    // pela IA, visão geral, projetos, contas e histórico. As de IA vêm logo
+    // depois do login por serem o diferencial do projeto.
     imagens: [
       '/images/projects/airdrop-tracker/1.webp',
       '/images/projects/airdrop-tracker/6.webp',
+      '/images/projects/airdrop-tracker/7.webp',
+      '/images/projects/airdrop-tracker/8.webp',
       '/images/projects/airdrop-tracker/2.webp',
       '/images/projects/airdrop-tracker/3.webp',
       '/images/projects/airdrop-tracker/4.webp',

@@ -14,13 +14,13 @@ export const workExperience = [
     highlights: {
       pt: [
         'Cliente recorrente: Level Cripto, com três projetos entregues, todos em produção e em evolução contínua.',
-        'Airdrop Tracker: aplicação multiusuário de controle financeiro, do modelo de dados ao deploy.',
+        'Level Pro: plataforma multiusuário da comunidade, com controle financeiro de airdrops, avisos escritos por IA e trade, do modelo de dados ao deploy.',
         'Level Cripto PRO: landing page full stack, do banco de dados ao deploy.',
         'EcoBot: bot de calendário econômico para Discord, em VM Linux com Docker.',
       ],
       en: [
         'Recurring client: Level Cripto, with three projects delivered, all in production and still evolving.',
-        'Airdrop Tracker: multi-user financial tracking app, from the data model to deployment.',
+        'Level Pro: multi-user community platform with airdrop financial tracking, AI-written announcements and trade calls, from the data model to deployment.',
         'Level Cripto PRO: full stack sales page, from database to deployment.',
         'EcoBot: economic calendar bot for Discord, on a Linux VM with Docker.',
       ],

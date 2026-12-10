@@ -19,17 +19,17 @@ Desenvolvedor Full Stack com foco em TypeScript, React/Next.js e Node.js, com ex
 
 ### Desenvolvedor Full Stack Freelancer (atual)
 
-Cliente recorrente: **Level Cripto**. Três projetos entregues para o mesmo cliente, todos em produção e em evolução contínua: uma aplicação multiusuário de controle financeiro, a landing page da plataforma e um bot de calendário econômico no Discord.
+Cliente recorrente: **Level Cripto**. Três projetos entregues para o mesmo cliente, todos em produção e em evolução contínua: a plataforma multiusuário da comunidade, a landing page da plataforma e um bot de calendário econômico no Discord.
 
-**Airdrop Tracker**: aplicação multiusuário de controle financeiro, em produção
-Demo: https://lvl-airdrop.vercel.app · Repositório: https://github.com/arturnery/airdrop-tracker
+**Level Pro**: plataforma multiusuário da comunidade (controle financeiro de airdrops, avisos com IA e trade), em produção
+Demo: https://level-pro-app.vercel.app · Case (código privado): https://github.com/arturnery/level-pro-case
 
 - Recebi do cliente o problema, não a solução: a comunidade controlava o farming de airdrops em planilhas sem saber quanto tinha investido nem o retorno real. Levantei os requisitos, modelei o domínio e escolhi a stack.
 - Escrevi o documento de arquitetura antes de implementar. A planilha misturava depósito e foto de saldo na mesma coluna, o que tornava todo somatório incorreto, então modelei o domínio como livro-razão: o saldo passa a ser resultado calculado dos lançamentos, assumindo em troca que toda variação precisa ser lançada.
-- Construí em Next.js 16 (App Router, Server Components), TypeScript strict, PostgreSQL serverless (Neon) e Drizzle ORM sobre 19 tabelas, com Auth.js, aprovação manual de cadastro e isolamento por usuário, em três fronteiras: leitura em consultas dedicadas, escrita em Server Actions validadas com Zod e cálculo financeiro em funções puras.
-- Integrei um LLM para lançamento por linguagem natural ("retirei $70 da Lighter e depositei na Variational" vira dois lançamentos preenchidos), tratando a saída do modelo como entrada não confiável, validada contra os dados reais, e mantendo a gravação sob confirmação humana.
-- Medi a instabilidade do plano gratuito (2 a 58 s na mesma chamada) e passei a consultar dois provedores em paralelo (Gemini e OpenRouter, API no formato da OpenAI, sem SDK), com classificação de falha e teto de custo, já que a demo é pública.
-- Escrevi 358 testes em Vitest, incluindo a integração com LLM simulando provedor sobrecarregado, travado ou respondendo lixo, viabilizados por cálculo e conferência viverem em funções puras.
+- Construí em Next.js 16 (App Router, Server Components), TypeScript strict, PostgreSQL serverless (Neon) e Drizzle ORM sobre 29 tabelas, com Auth.js, aprovação manual de cadastro e isolamento por usuário, em três fronteiras: leitura em consultas dedicadas, escrita em Server Actions validadas com Zod e cálculo financeiro em funções puras.
+- Integrei LLM em quatro fluxos (lançamento por frase, leitura de print, avisos e post do X) com a mesma regra: a saída do modelo é entrada não confiável, conferida contra os dados reais ou contra o texto de origem (link, @ ou número que não está na fonte é descartado, porque link falso é o golpe mais comum em airdrop), e nada é gravado sem confirmação humana.
+- Medi a instabilidade do plano gratuito (2 a 58 s na mesma chamada) e passei a consultar dois provedores em paralelo (Gemini e OpenRouter, API no formato da OpenAI, sem SDK), com classificação de falha e teto de custo. O "treino" da IA dos avisos é memória montada no prompt (regras, correções e referências de quem publica), sem fine-tuning.
+- Escrevi 564 testes em Vitest, incluindo a integração com LLM simulando provedor sobrecarregado, travado ou respondendo lixo, e 8 testes de ponta a ponta em Playwright que rodam no CI contra Postgres descartável e uma IA falsa.
 
 **Level Cripto PRO**: landing page full stack em produção
 Projeto: https://www.levelcripto.com.br/ · Repositório: https://github.com/arturnery/LevelCriptoPRO
@@ -91,7 +91,7 @@ Demo: https://foodexplorerrs.netlify.app · Repositório: https://github.com/art
 - **Backend:** Node.js, Express, tRPC, Server Actions, Zod, JWT (jose), Auth.js, bcrypt, Python (discord.py, BeautifulSoup4)
 - **Banco de Dados:** PostgreSQL (Neon serverless), MySQL, SQLite, Drizzle ORM (migrations versionadas), Knex
 - **IA / LLM:** APIs de LLM (Gemini, OpenRouter, formato OpenAI), saída estruturada validada com Zod, fallback de provedor
-- **Testes:** Vitest (602 testes escritos entre projetos), jsdom, GitHub Actions
+- **Testes:** Vitest (808 testes escritos entre projetos), Playwright (E2E no CI), jsdom, GitHub Actions
 - **DevOps / Deploy:** Docker (docker-compose, volumes, restart policy), Vercel, Oracle Cloud (VM Linux), Git/GitHub, esbuild
 - **Desenvolvimento assistido por IA:** Claude Code no dia a dia, com instruções de agente versionadas por projeto, catálogo próprio de padrões de defeito e revisão de todo código gerado antes do commit
 
