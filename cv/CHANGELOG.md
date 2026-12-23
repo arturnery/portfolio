@@ -19,6 +19,29 @@ pdftotext -bbox public/cv/Artur-Matoso-Nery-CV.pdf - | grep -o 'yMax="[0-9.]*"' 
 
 ---
 
+## 2026-12-23
+
+### Números conferidos e vocabulário de engenharia
+
+**No CV:** Level Pro de 564 para 651 testes e de 29 para 31 tabelas; Level Cripto
+PRO de 108 para 49 testes; Venda do Dia de 136 para 155; total entre projetos de
+808 para 855. "Em três fronteiras" virou "em arquitetura em camadas", e entrou a
+linha "Conceitos" em Habilidades. O bullet de deploy do EcoBot ficou mais curto
+para caber em 2 páginas.
+
+**De onde veio:** `npx vitest run` nos três projetos e `pgTable(` em
+`db/schema.ts`. Os 108 do Level Cripto PRO valiam até abril: o commit `c6c3748`,
+de 2026-08-07, reescreveu a suíte com 49 casos.
+
+**Pendente:** o commit `9ac49b2` do EcoBot (migração para o Investing.com) não está
+no GitHub. Até o push, o CV cita uma fonte e o repositório público mostra outra.
+
+**No site:** feito. Testes do Venda do Dia, Playwright e "Conceitos" em Skills,
+aviso de que o código do Level Pro é fechado e de que a demo do Food Explorer
+hiberna.
+
+---
+
 ## 2026-12-09
 
 ### Airdrop Tracker vira Level Pro, com código privado e repositório de apresentação

@@ -1,6 +1,6 @@
 # Portfólio — Artur Nery
 
-![Status](https://img.shields.io/badge/status-em%20desenvolvimento-yellow)
+![Status](https://img.shields.io/badge/status-em%20produção-brightgreen)
 ![React](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-5-646CFF?logo=vite&logoColor=white)
 ![Deploy](https://img.shields.io/badge/deploy-Vercel-000000?logo=vercel)
@@ -23,8 +23,9 @@ acessibilidade e código fácil de manter.
 
 🔗 **Online:** https://arturnery.vercel.app
 
-<!-- Substitua pelos seus prints/GIF (sugestão: um do tema claro e um do escuro) -->
-> `[ADICIONAR SCREENSHOT/GIF AQUI — ex.: docs/preview-dark.png e docs/preview-light.png]`
+| Claro | Escuro |
+|---|---|
+| ![Página inicial no tema claro](docs/preview-light.png) | ![Página inicial no tema escuro](docs/preview-dark.png) |
 
 ---
 
@@ -237,9 +238,9 @@ npm run preview   # validação visual e de acessibilidade
 
 ## Roadmap
 
-- [ ] Preencher os dados reais dos projetos e adicionar screenshots
-- [ ] Adicionar o CV em PDF e os links de GitHub/LinkedIn
-- [ ] Imagem Open Graph (`public/og-image.png`, 1200×630)
+- [x] Dados reais dos projetos e screenshots
+- [x] CV em PDF e links de GitHub/LinkedIn
+- [x] Imagem Open Graph (`public/og-image.png`, 1200×630)
 - [ ] Filtro de projetos por categoria (dados já preparados para isso)
 - [ ] Testes com Vitest + React Testing Library
 - [ ] Auditoria de acessibilidade automatizada e checagem Lighthouse no CI

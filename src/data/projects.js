@@ -122,8 +122,8 @@ export const projects = [
       en: 'Venda do Dia',
     },
     descricao: {
-      pt: 'Meu TCC de ADS: um app PWA de controle de vendas diárias para uma mercearia de bairro, que funciona offline e sem custo de manutenção. Pratiquei decisões como representar dinheiro em centavos (inteiros) para evitar erros de ponto flutuante, isolar a lógica de negócio do DOM para testar e cobrir o sistema com 136 testes automatizados.',
-      en: 'My Systems Analysis capstone: a PWA for daily sales control at a neighborhood grocery store, working offline at zero maintenance cost. I practiced decisions like handling money as integer cents to avoid floating-point errors, isolating business logic from the DOM for testing and covering it with 136 automated tests.',
+      pt: 'Meu TCC de ADS: um app PWA de controle de vendas diárias para uma mercearia de bairro, que funciona offline e sem custo de manutenção. Pratiquei decisões como representar dinheiro em centavos (inteiros) para evitar erros de ponto flutuante, isolar a lógica de negócio do DOM para testar e cobrir o sistema com 155 testes automatizados.',
+      en: 'My Systems Analysis capstone: a PWA for daily sales control at a neighborhood grocery store, working offline at zero maintenance cost. I practiced decisions like handling money as integer cents to avoid floating-point errors, isolating business logic from the DOM for testing and covering it with 155 automated tests.',
     },
     stack: ['JavaScript', 'HTML', 'CSS', 'PWA', 'Service Worker', 'Vitest', 'GitHub Actions'],
     categoria: 'academico',
@@ -139,8 +139,8 @@ export const projects = [
       en: 'Food Explorer',
     },
     descricao: {
-      pt: 'Aplicação full stack de cardápio digital para restaurantes: autenticação JWT, acesso por perfil (admin e cliente), CRUD de pratos com upload de imagens e busca por nome ou ingrediente. Projeto de conclusão da formação Rocketseat, onde pratiquei rotas protegidas, modelagem relacional e a organização cliente/servidor.',
-      en: 'Full stack digital menu application for restaurants: JWT authentication, role-based access (admin and customer), dish CRUD with image uploads and search by name or ingredient. Capstone project from the Rocketseat program, where I practiced protected routes, relational modeling and client/server organization.',
+      pt: 'Aplicação full stack de cardápio digital para restaurantes: autenticação JWT, acesso por perfil (admin e cliente), CRUD de pratos com upload de imagens e busca por nome ou ingrediente. Projeto de conclusão da formação Rocketseat, onde pratiquei rotas protegidas, modelagem relacional e a organização cliente/servidor. O primeiro acesso à demo pode demorar: o servidor gratuito hiberna.',
+      en: 'Full stack digital menu application for restaurants: JWT authentication, role-based access (admin and customer), dish CRUD with image uploads and search by name or ingredient. Capstone project from the Rocketseat program, where I practiced protected routes, relational modeling and client/server organization. The first demo load may be slow: the free server sleeps when idle.',
     },
     stack: ['React', 'Vite', 'Styled-components', 'Node.js', 'Express', 'SQLite', 'Knex', 'JWT'],
     categoria: 'academico',
