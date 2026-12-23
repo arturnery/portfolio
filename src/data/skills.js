@@ -58,7 +58,12 @@ export const skillGroups = [
   {
     id: 'tests',
     labelKey: 'skills_cat_tests',
-    items: ['Vitest', 'jsdom', 'GitHub Actions'],
+    items: ['Vitest', 'Playwright (E2E)', 'jsdom', 'GitHub Actions'],
+  },
+  {
+    id: 'concepts',
+    labelKey: 'skills_cat_concepts',
+    items: ['SOLID', 'Clean Code', 'Layered Architecture', 'Data Modeling'],
   },
   {
     id: 'devops',

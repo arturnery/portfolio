@@ -63,7 +63,7 @@ export const translations = {
       'Uma seleção de trabalhos pagos e projetos de formação.',
     projects_featured_title: 'Trabalhos profissionais / freelance',
     projects_featured_desc:
-      'Projetos reais pelos quais fui contratado, com código aberto no repositório.',
+      'Projetos reais pelos quais fui contratado. O código é aberto, exceto o do Level Pro, que tem um repositório de apresentação.',
     projects_academic_title: 'Projetos acadêmicos',
     projects_academic_desc:
       'Projetos de conclusão e formação, com foco nas decisões técnicas e no aprendizado.',
@@ -80,6 +80,7 @@ export const translations = {
     skills_cat_database: 'Banco de dados',
     skills_cat_ai: 'IA / LLM',
     skills_cat_tests: 'Testes',
+    skills_cat_concepts: 'Conceitos',
     skills_cat_devops: 'DevOps / Deploy',
     skills_cat_tools: 'Ferramentas',
     skills_cat_learning: 'Estudando',
@@ -144,7 +145,7 @@ export const translations = {
     projects_subtitle: 'A selection of paid work and educational projects.',
     projects_featured_title: 'Professional / freelance work',
     projects_featured_desc:
-      'Real projects I was hired for, with open source code on the repository.',
+      'Real projects I was hired for. The code is public, except for Level Pro, which has a case-study repository.',
     projects_academic_title: 'Academic projects',
     projects_academic_desc:
       'Capstone and coursework projects, focused on technical decisions and learning.',
@@ -161,6 +162,7 @@ export const translations = {
     skills_cat_database: 'Database',
     skills_cat_ai: 'AI / LLM',
     skills_cat_tests: 'Testing',
+    skills_cat_concepts: 'Concepts',
     skills_cat_devops: 'DevOps / Deploy',
     skills_cat_tools: 'Tools',
     skills_cat_learning: 'Learning',
