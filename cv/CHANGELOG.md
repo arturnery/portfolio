@@ -33,8 +33,10 @@ para caber em 2 páginas.
 `db/schema.ts`. Os 108 do Level Cripto PRO valiam até abril: o commit `c6c3748`,
 de 2026-08-07, reescreveu a suíte com 49 casos.
 
-**Pendente:** o commit `9ac49b2` do EcoBot (migração para o Investing.com) não está
-no GitHub. Até o push, o CV cita uma fonte e o repositório público mostra outra.
+**Conferido em 2026-12-28:** a migração do EcoBot para o Investing.com já está no
+GitHub dele desde 2026-08-13 (`ad9e903`). O `9ac49b2`, citado aqui antes como
+pendência, é um commit deste portfólio. Falta só o README do EcoBot, que ainda
+menciona o ForexFactory em dois trechos.
 
 **No site:** feito. Testes do Venda do Dia, Playwright e "Conceitos" em Skills,
 aviso de que o código do Level Pro é fechado e de que a demo do Food Explorer
