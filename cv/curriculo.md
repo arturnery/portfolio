@@ -26,17 +26,17 @@ Demo: https://level-pro-app.vercel.app · Case (código privado): https://github
 
 - Recebi do cliente o problema, não a solução: a comunidade controlava o farming de airdrops em planilhas sem saber quanto tinha investido nem o retorno real. Levantei os requisitos, modelei o domínio e escolhi a stack.
 - Escrevi o documento de arquitetura antes de implementar. A planilha misturava depósito e foto de saldo na mesma coluna, o que tornava todo somatório incorreto, então modelei o domínio como livro-razão: o saldo passa a ser resultado calculado dos lançamentos, assumindo em troca que toda variação precisa ser lançada.
-- Construí em Next.js 16 (App Router, Server Components), TypeScript strict, PostgreSQL serverless (Neon) e Drizzle ORM sobre 31 tabelas, com Auth.js, aprovação manual de cadastro e isolamento por usuário, em arquitetura em camadas: leitura em consultas dedicadas, escrita em Server Actions validadas com Zod e cálculo financeiro em funções puras.
-- Integrei LLM em quatro fluxos (lançamento por frase, leitura de print, avisos e post do X) com a mesma regra: a saída do modelo é entrada não confiável, conferida contra os dados reais ou contra o texto de origem (link, @ ou número que não está na fonte é descartado, porque link falso é o golpe mais comum em airdrop), e nada é gravado sem confirmação humana.
+- Construí em Next.js 16 (App Router, Server Components), TypeScript strict, PostgreSQL serverless (Neon) e Drizzle ORM sobre 32 tabelas, com Auth.js, aprovação manual de cadastro e isolamento por usuário, em arquitetura em camadas: leitura em consultas dedicadas, escrita em Server Actions validadas com Zod e cálculo financeiro em funções puras.
+- Integrei LLM em seis fluxos (lançamento e agenda por frase, leitura de print, avisos, post do X e resumo econômico) com a mesma regra: a saída do modelo é entrada não confiável, conferida contra os dados reais ou contra o texto de origem (link, @ ou número que não está na fonte é descartado, porque link falso é o golpe mais comum em airdrop), e nada é gravado sem confirmação humana.
 - Medi a instabilidade do plano gratuito (2 a 58 s na mesma chamada) e passei a consultar dois provedores em paralelo (Gemini e OpenRouter, API no formato da OpenAI, sem SDK), com classificação de falha e teto de custo. O "treino" da IA dos avisos é memória montada no prompt (regras, correções e referências de quem publica), sem fine-tuning.
-- Escrevi 651 testes em Vitest, incluindo a integração com LLM simulando provedor sobrecarregado, travado ou respondendo lixo, e 8 testes de ponta a ponta em Playwright que rodam no CI contra Postgres descartável e uma IA falsa.
+- Transformei a API do EcoBot em um painel de 22 indicadores econômicos em que uma regra fixa e testada, não a IA, diz se o resultado é favorável, porque o mesmo número precisa receber sempre a mesma leitura.
+- Escrevi 728 testes em Vitest, incluindo a integração com LLM simulando provedor sobrecarregado, travado ou respondendo lixo, e 8 testes de ponta a ponta em Playwright, mensais no CI, contra Postgres descartável e uma IA falsa.
 
 **Level Cripto PRO**: landing page full stack em produção
 Projeto: https://www.levelcripto.com.br/ · Repositório: https://github.com/arturnery/LevelCriptoPRO
 
 - Desenvolvi e publiquei em produção a landing page full stack do Level Cripto PRO, com sistema de captação de leads integrado a banco de dados.
 - Migrei a aplicação de uma plataforma proprietária para uma stack open source com infraestrutura própria, reduzindo o custo de hospedagem a zero (Vercel + Neon, free tier).
-- Construí o frontend com React 19, TypeScript e Vite, utilizando TailwindCSS e componentes Radix UI (Shadcn/ui), com layout responsivo e seções dinâmicas (countdown, carousel de depoimentos, FAQ).
 - Implementei comunicação end-to-end com tRPC, garantindo type-safety entre cliente e servidor sem geração de código, e validação de dados com Zod (schemas únicos compartilhados).
 - Desenvolvi backend em Node.js + Express com PostgreSQL serverless (Neon) via Drizzle ORM, incluindo autenticação JWT (jose), tratamento de erros e detecção de e-mails duplicados.
 - Escrevi 49 testes automatizados com Vitest cobrindo validações de formulário, máscaras de telefone (BR e internacional), tratamento de erros do Drizzle e fluxo de autenticação.
@@ -45,7 +45,7 @@ Projeto: https://www.levelcripto.com.br/ · Repositório: https://github.com/art
 **EcoBot**: bot de calendário econômico no Discord e API REST, em produção
 Repositório: https://github.com/arturnery/discord-eco-bot
 
-- Desenvolvi em Python um bot que publica no Discord agenda, alertas e resultados com análise de surpresa (real vs. previsão), e uma API em FastAPI, com chave e HTTPS, que entrega o calendário a outros sistemas.
+- Desenvolvi em Python um bot que publica no Discord agenda, alertas e resultados com análise de surpresa (real vs. previsão), e uma API em FastAPI, com chave e HTTPS, que alimenta o calendário do Level Pro em produção.
 - Quando a fonte de dados passou a bloquear as consultas, refiz a coleta combinando duas fontes com prioridade por campo. Medi antes de confiar: a previsão de uma delas só coincidia com a referência em 9 de 45 eventos, então aproveito dela apenas agenda e resultados.
 - Escolhi SQLite com gravação idempotente, e não um servidor de banco, porque há um único processo gravando em uma VM de 1 GB. Bot e API leem do banco, então seguem respondendo se uma fonte cair, e o bot avisa no canal.
 - Escrevi 120 testes em pytest, sem acesso à internet, rodando no GitHub Actions a cada push.
@@ -91,7 +91,7 @@ Demo: https://foodexplorerrs.netlify.app · Repositório: https://github.com/art
 - **Backend:** Node.js, Express, tRPC, Server Actions, Zod, JWT (jose), Auth.js, bcrypt, Python (FastAPI, discord.py)
 - **Banco de Dados:** PostgreSQL (Neon serverless), MySQL, SQLite, Drizzle ORM (migrations versionadas), Knex
 - **IA / LLM:** APIs de LLM (Gemini, OpenRouter, formato OpenAI), saída estruturada validada com Zod, fallback de provedor
-- **Testes:** Vitest (855 testes escritos entre projetos), pytest, Playwright (E2E no CI), jsdom, GitHub Actions
+- **Testes:** Vitest (932 testes escritos entre projetos), pytest, Playwright (E2E no CI), jsdom, GitHub Actions
 - **DevOps / Deploy:** Docker (docker-compose, volumes), Caddy, Vercel, Oracle Cloud (VM Linux), Git/GitHub, esbuild
 - **Conceitos:** SOLID, Clean Code, arquitetura em camadas, modelagem de dados
 - **Desenvolvimento assistido por IA:** Claude Code no dia a dia, com instruções de agente versionadas por projeto, catálogo próprio de padrões de defeito e revisão de todo código gerado antes do commit
