@@ -94,8 +94,8 @@ export const projects = [
       en: 'EcoBot',
     },
     descricao: {
-      pt: 'Fui contratado pela Level Cripto para levar a agenda econômica ao Discord, com alertas e análise de surpresa. Roda 24/7 e entrega o mesmo calendário a outros sistemas por uma API protegida por chave.',
-      en: 'I was hired by Level Cripto to bring the economic calendar to Discord, with alerts and surprise analysis. It runs 24/7 and serves the same calendar to other systems through a key-protected API.',
+      pt: 'Fui contratado pela Level Cripto para levar a agenda econômica ao Discord, com alertas e análise de surpresa. Roda 24/7 e alimenta também o calendário do Level Pro, por uma API protegida por chave.',
+      en: 'I was hired by Level Cripto to bring the economic calendar to Discord, with alerts and surprise analysis. It runs 24/7 and also feeds the Level Pro calendar through a key-protected API.',
     },
     stack: ['Python', 'FastAPI', 'discord.py', 'SQLite', 'pytest', 'Docker', 'Caddy', 'Oracle Cloud'],
     categoria: 'freelance',

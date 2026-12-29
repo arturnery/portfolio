@@ -45,7 +45,7 @@ Projeto: https://www.levelcripto.com.br/ · Repositório: https://github.com/art
 **EcoBot**: bot de calendário econômico no Discord e API REST, em produção
 Repositório: https://github.com/arturnery/discord-eco-bot
 
-- Desenvolvi em Python um bot que publica no Discord agenda, alertas e resultados com análise de surpresa (real vs. previsão), e uma API em FastAPI, com chave e HTTPS, que entrega o calendário a outros sistemas.
+- Desenvolvi em Python um bot que publica no Discord agenda, alertas e resultados com análise de surpresa (real vs. previsão), e uma API em FastAPI, com chave e HTTPS, que alimenta o calendário do Level Pro em produção.
 - Quando a fonte de dados passou a bloquear as consultas, refiz a coleta combinando duas fontes com prioridade por campo. Medi antes de confiar: a previsão de uma delas só coincidia com a referência em 9 de 45 eventos, então aproveito dela apenas agenda e resultados.
 - Escolhi SQLite com gravação idempotente, e não um servidor de banco, porque há um único processo gravando em uma VM de 1 GB. Bot e API leem do banco, então seguem respondendo se uma fonte cair, e o bot avisa no canal.
 - Escrevi 120 testes em pytest, sem acesso à internet, rodando no GitHub Actions a cada push.

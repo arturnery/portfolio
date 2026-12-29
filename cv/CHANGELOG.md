@@ -33,8 +33,8 @@ a escolha do SQLite estão em "Decisões técnicas" do README. HTTPS, chave e co
 foram conferidos pela internet em 2026-12-29.
 
 **Deixado de fora:** o bug de fuso horário por IP, porque a variável que o
-resolvia deixou de existir (continua contado no README). Também não entra que o
-Level Pro consome a API: a integração ainda não foi feita. Os 120 testes não
+resolvia deixou de existir (continua contado no README). O
+consumo pelo Level Pro ficou para a entrada abaixo, feita no mesmo dia. Os 120 testes não
 somam nos 855, que são só de Vitest.
 
 **No site:** feito em `projects.js` (descrição e stack), `experience.js` e
@@ -45,6 +45,17 @@ somam nos 855, que são só de Vitest.
 
 `npm run cv` passou a salvar também em `CV-ATT/`, com a data no nome. A pasta fica
 fora do git.
+
+### EcoBot ligado ao Level Pro
+
+**No CV:** o primeiro bullet do EcoBot troca "entrega o calendário a outros
+sistemas" por "alimenta o calendário do Level Pro em produção".
+
+**De onde veio:** `lib/ecobot.ts` no Level Pro (commit `af95d39`, publicado), os
+eventos visíveis em `/conhecer/calendario` no site no ar e as consultas a
+`/eventos` no log da API, tudo conferido em 2026-12-29.
+
+**No site:** feito em `projects.js` e `experience.js`.
 
 ---
 
