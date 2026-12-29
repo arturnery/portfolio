@@ -7,15 +7,44 @@ Cada entrada responde três coisas: **o que mudou**, **de onde veio a informaç�
 (porque toda afirmação do CV tem que sobreviver a "me dá um exemplo") e **o que
 isso exige no site**.
 
-Estado do PDF: **2 páginas**, com cerca de 3pt de folga no fim da página 2 (o texto
-termina 34pt acima da borda, e a margem inferior é de 31pt). Qualquer
-adição a partir daqui empurra para a terceira página e exige corte em outro
-lugar. Medir antes de decidir o que cortar:
+Estado do PDF: **2 páginas**, com cerca de 50pt de folga no fim da página 2 (umas
+4 linhas). O EcoBot começa no fim da página 1: se o texto acima dele crescer uma
+linha, o título se separa dos itens. Conferir a quebra e medir antes de cortar:
 
 ```bash
 npm run cv
 pdftotext -bbox public/cv/Artur-Matoso-Nery-CV.pdf - | grep -o 'yMax="[0-9.]*"' | ...
 ```
+
+---
+
+## 2026-12-29
+
+### EcoBot reformulado: API, banco e duas fontes de dados
+
+**No CV:** os 5 bullets do EcoBot foram reescritos (bot e API em FastAPI, coleta
+com duas fontes, SQLite, 120 testes em pytest, publicação com HTTPS). Em
+Habilidades, entraram FastAPI, pytest e Caddy, e saiu BeautifulSoup4, que o
+projeto não usa mais.
+
+**De onde veio:** 120 testes rodando `pytest` no repositório do EcoBot. As duas
+fontes, o "9 de 45" (comparação com o Investing.com em eventos de alto impacto) e
+a escolha do SQLite estão em "Decisões técnicas" do README. HTTPS, chave e coleta
+foram conferidos pela internet em 2026-12-29.
+
+**Deixado de fora:** o bug de fuso horário por IP, porque a variável que o
+resolvia deixou de existir (continua contado no README). Também não entra que o
+Level Pro consome a API: a integração ainda não foi feita. Os 120 testes não
+somam nos 855, que são só de Vitest.
+
+**No site:** feito em `projects.js` (descrição e stack), `experience.js` e
+`skills.js`. **Pendente:** as capturas do card são de junho e mostram
+"ForexFactory" no rodapé e títulos em inglês. Refazer com as postagens novas.
+
+### Cópia datada do PDF
+
+`npm run cv` passou a salvar também em `CV-ATT/`, com a data no nome. A pasta fica
+fora do git.
 
 ---
 

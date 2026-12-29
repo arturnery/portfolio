@@ -94,10 +94,10 @@ export const projects = [
       en: 'EcoBot',
     },
     descricao: {
-      pt: 'Fui contratado pela Level Cripto para desenvolver um bot que entrega no Discord a agenda econômica diária, com alertas e análise de surpresa para antecipar alta volatilidade. Roda 24/7 em produção.',
-      en: 'I was hired by Level Cripto to build a bot that posts the daily economic calendar to Discord, with alerts and surprise analysis to anticipate high volatility. Runs 24/7 in production.',
+      pt: 'Fui contratado pela Level Cripto para levar a agenda econômica ao Discord, com alertas e análise de surpresa. Roda 24/7 e entrega o mesmo calendário a outros sistemas por uma API protegida por chave.',
+      en: 'I was hired by Level Cripto to bring the economic calendar to Discord, with alerts and surprise analysis. It runs 24/7 and serves the same calendar to other systems through a key-protected API.',
     },
-    stack: ['Python', 'discord.py', 'Docker', 'BeautifulSoup4', 'Oracle Cloud', 'Linux'],
+    stack: ['Python', 'FastAPI', 'discord.py', 'SQLite', 'pytest', 'Docker', 'Caddy', 'Oracle Cloud'],
     categoria: 'freelance',
     destaque: true,
     repoUrl: 'https://github.com/arturnery/discord-eco-bot',

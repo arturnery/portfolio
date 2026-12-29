@@ -7,6 +7,9 @@ node_modules
 dist
 dist-ssr
 
+# Cópias datadas do CV (npm run cv)
+CV-ATT/
+
 # Local env files
 *.local
 .env

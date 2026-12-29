@@ -41,8 +41,7 @@ export const skillGroups = [
       'JWT (jose)',
       'Auth.js',
       'bcrypt',
-      'Python (discord.py)',
-      'BeautifulSoup4',
+      'Python (FastAPI, discord.py)',
     ],
   },
   {
@@ -58,7 +57,7 @@ export const skillGroups = [
   {
     id: 'tests',
     labelKey: 'skills_cat_tests',
-    items: ['Vitest', 'Playwright (E2E)', 'jsdom', 'GitHub Actions'],
+    items: ['Vitest', 'pytest', 'Playwright (E2E)', 'jsdom', 'GitHub Actions'],
   },
   {
     id: 'concepts',

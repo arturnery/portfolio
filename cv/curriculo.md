@@ -19,7 +19,7 @@ Desenvolvedor Full Stack com foco em TypeScript, React/Next.js e Node.js, com ex
 
 ### Desenvolvedor Full Stack Freelancer (atual)
 
-Cliente recorrente: **Level Cripto**. Três projetos entregues para o mesmo cliente, todos em produção e em evolução contínua: a plataforma multiusuário da comunidade, a landing page da plataforma e um bot de calendário econômico no Discord.
+Cliente recorrente: **Level Cripto**. Três projetos entregues para o mesmo cliente, todos em produção e em evolução contínua: a plataforma multiusuário da comunidade, a landing page da plataforma e um bot de calendário econômico com API.
 
 **Level Pro**: plataforma multiusuário da comunidade (controle financeiro de airdrops, avisos com IA e trade), em produção
 Demo: https://level-pro-app.vercel.app · Case (código privado): https://github.com/arturnery/level-pro-case
@@ -42,14 +42,14 @@ Projeto: https://www.levelcripto.com.br/ · Repositório: https://github.com/art
 - Escrevi 49 testes automatizados com Vitest cobrindo validações de formulário, máscaras de telefone (BR e internacional), tratamento de erros do Drizzle e fluxo de autenticação.
 - Configurei deploy serverless no Vercel: diagnostiquei e resolvi ERR_MODULE_NOT_FOUND em produção pré-compilando o handler tRPC com esbuild como bundle autossuficiente.
 
-**EcoBot**: bot de calendário econômico para Discord, rodando 24/7 em produção
+**EcoBot**: bot de calendário econômico no Discord e API REST, em produção
 Repositório: https://github.com/arturnery/discord-eco-bot
 
-- Desenvolvi um bot em Python que monitora o calendário econômico do Investing.com e entrega automaticamente agenda diária, alertas pré-evento e resultados com análise de surpresa (real vs. previsão) em um canal do Discord, para antecipar janelas de alta volatilidade no mercado.
-- Implementei deploy em produção em VM Linux na nuvem (Oracle Cloud Always Free, Ubuntu) com Docker e docker-compose, usando `restart: always` para disponibilidade contínua, com atualização via SSH/SCP.
-- Diagnostiquei e resolvi um bug que só aparecia em produção: a fonte servia horários conforme o IP do servidor, então tornei o timezone configurável por variável de ambiente, resolvendo sem alterar código.
-- Implementei persistência de estado em arquivo com volume Docker para garantir idempotência: alertas e resultados não são reenviados após reinício do container, sem a complexidade de um banco de dados.
-- Construí o scraper com BeautifulSoup4 + lxml e retry automático (5 tentativas), além de filtros configuráveis de moeda e impacto via variáveis de ambiente.
+- Desenvolvi em Python um bot que publica no Discord agenda, alertas e resultados com análise de surpresa (real vs. previsão), e uma API em FastAPI, com chave e HTTPS, que entrega o calendário a outros sistemas.
+- Quando a fonte de dados passou a bloquear as consultas, refiz a coleta combinando duas fontes com prioridade por campo. Medi antes de confiar: a previsão de uma delas só coincidia com a referência em 9 de 45 eventos, então aproveito dela apenas agenda e resultados.
+- Escolhi SQLite com gravação idempotente, e não um servidor de banco, porque há um único processo gravando em uma VM de 1 GB. Bot e API leem do banco, então seguem respondendo se uma fonte cair, e o bot avisa no canal.
+- Escrevi 120 testes em pytest, sem acesso à internet, rodando no GitHub Actions a cada push.
+- Publiquei em VM Linux (Oracle Cloud) com Docker e docker-compose, e Caddy emitindo e renovando o certificado HTTPS.
 
 ---
 
@@ -88,11 +88,11 @@ Demo: https://foodexplorerrs.netlify.app · Repositório: https://github.com/art
 
 - **Linguagens:** TypeScript, JavaScript, Python, SQL
 - **Frontend:** React, Next.js (App Router, Server Components), Vite, TailwindCSS, Radix UI / Shadcn, Styled-components, CSS Modules, PWA / Service Worker, acessibilidade (WCAG AA)
-- **Backend:** Node.js, Express, tRPC, Server Actions, Zod, JWT (jose), Auth.js, bcrypt, Python (discord.py, BeautifulSoup4)
+- **Backend:** Node.js, Express, tRPC, Server Actions, Zod, JWT (jose), Auth.js, bcrypt, Python (FastAPI, discord.py)
 - **Banco de Dados:** PostgreSQL (Neon serverless), MySQL, SQLite, Drizzle ORM (migrations versionadas), Knex
 - **IA / LLM:** APIs de LLM (Gemini, OpenRouter, formato OpenAI), saída estruturada validada com Zod, fallback de provedor
-- **Testes:** Vitest (855 testes escritos entre projetos), Playwright (E2E no CI), jsdom, GitHub Actions
-- **DevOps / Deploy:** Docker (docker-compose, volumes, restart policy), Vercel, Oracle Cloud (VM Linux), Git/GitHub, esbuild
+- **Testes:** Vitest (855 testes escritos entre projetos), pytest, Playwright (E2E no CI), jsdom, GitHub Actions
+- **DevOps / Deploy:** Docker (docker-compose, volumes), Caddy, Vercel, Oracle Cloud (VM Linux), Git/GitHub, esbuild
 - **Conceitos:** SOLID, Clean Code, arquitetura em camadas, modelagem de dados
 - **Desenvolvimento assistido por IA:** Claude Code no dia a dia, com instruções de agente versionadas por projeto, catálogo próprio de padrões de defeito e revisão de todo código gerado antes do commit
 

@@ -6,12 +6,14 @@
   Fonte de verdade: cv/curriculo.md (texto, versionado no git).
   Saída: public/cv/Artur-Matoso-Nery-CV.pdf (é o arquivo que profile.js serve
   no botão "Baixar CV" do site).
+  Cópia datada: CV-ATT/Artur-Matoso-Nery-CV-AAAA-MM-DD.pdf (fora do git). A data
+  mais recente é o CV atual; gerar de novo no mesmo dia substitui a cópia do dia.
 
   Sem dependências: converte um subconjunto de Markdown para HTML e imprime
   com o Chrome em modo headless, que já está instalado na máquina.
 */
 
-import { readFileSync, writeFileSync, mkdirSync } from 'node:fs'
+import { copyFileSync, readFileSync, writeFileSync, mkdirSync } from 'node:fs'
 import { execFileSync } from 'node:child_process'
 import { fileURLToPath } from 'node:url'
 import { dirname, join } from 'node:path'
@@ -20,6 +22,7 @@ import { tmpdir } from 'node:os'
 const root = join(dirname(fileURLToPath(import.meta.url)), '..')
 const SRC = join(root, 'cv', 'curriculo.md')
 const OUT = join(root, 'public', 'cv', 'Artur-Matoso-Nery-CV.pdf')
+const COPIAS = join(root, 'CV-ATT')
 
 /* Candidatos a binário do Chrome, em ordem de preferência. */
 const CHROME = ['google-chrome', 'chromium', 'chromium-browser', 'google-chrome-stable']
@@ -251,3 +254,10 @@ execFileSync(
 )
 
 console.log(`PDF gerado: ${OUT.replace(root + '/', '')}`)
+
+// sv-SE formata como AAAA-MM-DD, na data local (toISOString usaria UTC)
+const hoje = new Date().toLocaleDateString('sv-SE')
+const copia = join(COPIAS, `Artur-Matoso-Nery-CV-${hoje}.pdf`)
+mkdirSync(COPIAS, { recursive: true })
+copyFileSync(OUT, copia)
+console.log(`Cópia datada: ${copia.replace(root + '/', '')}`)
