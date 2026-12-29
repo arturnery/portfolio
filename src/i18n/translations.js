@@ -40,7 +40,7 @@ export const translations = {
     // --- Resumo Profissional ---
     about_title: 'Resumo Profissional',
     about_bio:
-      'Desenvolvedor Full Stack com foco em TypeScript, React/Next.js e Node.js, com experiência prática construindo aplicações completas, da modelagem do banco ao deploy em produção. Como freelancer, entreguei três projetos em produção para o mesmo cliente, trabalhando com type-safety end-to-end (tRPC + Zod), bancos serverless, APIs de LLM, testes automatizados com Vitest e infraestrutura própria (Vercel, Docker em VM Linux). Também sou formado em Direito, base que ajuda a levantar requisitos e a entender produtos jurídicos, financeiros e regulados.',
+      'Desenvolvedor Full Stack com foco em TypeScript, React/Next.js e Node.js, com experiência prática construindo aplicações completas, da modelagem do banco ao deploy em produção. Como freelancer, entreguei três projetos em produção para o mesmo cliente, trabalhando com type-safety end-to-end (tRPC + Zod), bancos serverless, APIs de LLM, testes automatizados com Vitest e infraestrutura própria (Vercel, Docker em VM Linux).',
     about_seeking_label: 'O que estou buscando',
     about_seeking:
       'Uma vaga de desenvolvedor júnior, CLT ou PJ, remota, para contribuir em times de produto e evoluir em boas práticas, code review e desenvolvimento colaborativo.',
@@ -123,7 +123,7 @@ export const translations = {
     // --- Professional Summary ---
     about_title: 'Professional Summary',
     about_bio:
-      'Full Stack Developer focused on TypeScript, React/Next.js and Node.js, with hands-on experience building complete applications, from database modeling to production deployment. As a freelancer, I have delivered three projects in production for the same client, working with end-to-end type-safety (tRPC + Zod), serverless databases, LLM APIs, automated testing with Vitest, and self-managed infrastructure (Vercel, Docker on a Linux VM). I also hold a law degree, which helps me gather requirements and understand legal, financial and regulated products.',
+      'Full Stack Developer focused on TypeScript, React/Next.js and Node.js, with hands-on experience building complete applications, from database modeling to production deployment. As a freelancer, I have delivered three projects in production for the same client, working with end-to-end type-safety (tRPC + Zod), serverless databases, LLM APIs, automated testing with Vitest, and self-managed infrastructure (Vercel, Docker on a Linux VM).',
     about_seeking_label: "What I'm looking for",
     about_seeking:
       'A remote junior developer role, to contribute to product teams and grow in best practices, code review, and collaborative development.',
