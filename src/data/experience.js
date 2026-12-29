@@ -6,7 +6,7 @@
 export const workExperience = [
   {
     id: 'freelance-fullstack',
-    period: { pt: 'Atual', en: 'Present' },
+    period: { pt: 'Jan. 2026 até o momento', en: 'Jan 2026 to present' },
     title: {
       pt: 'Desenvolvedor Full Stack Freelancer',
       en: 'Full Stack Developer, Freelance',
@@ -45,6 +45,15 @@ export const education = [
     degree: {
       pt: 'Tecnólogo em Análise e Desenvolvimento de Sistemas (Descomplica)',
       en: 'Associate Degree in Systems Analysis and Development (Descomplica)',
+    },
+    status: { pt: 'Concluído', en: 'Completed' },
+  },
+  {
+    id: 'direito',
+    period: '2015 – 2021',
+    degree: {
+      pt: 'Bacharelado em Direito (Faculdade Arquidiocesana de Curvelo, FAC)',
+      en: "Bachelor's Degree in Law (Faculdade Arquidiocesana de Curvelo, FAC)",
     },
     status: { pt: 'Concluído', en: 'Completed' },
   },
