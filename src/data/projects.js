@@ -44,8 +44,8 @@ export const projects = [
       en: 'Level Pro',
     },
     descricao: {
-      pt: 'Fui contratado pela Level Cripto para criar a plataforma da comunidade: controle financeiro de airdrops, avisos escritos por IA, operações de trade e um painel que explica os dados econômicos.',
-      en: 'I was hired by Level Cripto to build their community platform: financial tracking for crypto airdrops, AI-written announcements, trade calls and a dashboard that explains economic data.',
+      pt: 'Fui contratado pela Level Cripto para criar a plataforma da comunidade: controle financeiro de airdrops, avisos escritos por IA, operações de trade e análise econômica com placar de acertos.',
+      en: 'I was hired by Level Cripto to build their community platform: financial tracking for crypto airdrops, AI-written announcements, trade calls and economic analysis scored against the market.',
     },
     stack: ['Next.js', 'TypeScript', 'Tailwind', 'PostgreSQL', 'Drizzle ORM', 'Auth.js', 'Gemini API', 'OpenRouter', 'Playwright'],
     categoria: 'freelance',
