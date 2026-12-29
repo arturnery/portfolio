@@ -33,17 +33,17 @@ export const translations = {
     // --- Hero ---
     hero_role: 'Desenvolvedor Full Stack',
     hero_tagline:
-      'Em busca da minha primeira oportunidade como desenvolvedor.',
+      'Três projetos em produção como freelancer. Em busca de uma vaga júnior, remota.',
     hero_cta_projects: 'Ver projetos',
     hero_cta_cv: 'Baixar CV',
 
     // --- Resumo Profissional ---
     about_title: 'Resumo Profissional',
     about_bio:
-      'Desenvolvedor Full Stack com foco em TypeScript, React/Next.js e Node.js, com experiência prática construindo aplicações completas, da modelagem do banco ao deploy em produção. Como freelancer, entreguei três projetos em produção para o mesmo cliente, trabalhando com type-safety end-to-end (tRPC + Zod), bancos serverless, APIs de LLM, testes automatizados com Vitest e infraestrutura própria (Vercel, Docker em VM Linux).',
+      'Desenvolvedor Full Stack com foco em TypeScript, React/Next.js e Node.js, com experiência prática construindo aplicações completas, da modelagem do banco ao deploy em produção. Como freelancer, entreguei três projetos em produção para o mesmo cliente, trabalhando com type-safety end-to-end (tRPC + Zod), bancos serverless, APIs de LLM, testes automatizados com Vitest e infraestrutura própria (Vercel, Docker em VM Linux). Também sou formado em Direito, base que ajuda a levantar requisitos e a entender produtos jurídicos, financeiros e regulados.',
     about_seeking_label: 'O que estou buscando',
     about_seeking:
-      'Minha primeira oportunidade como desenvolvedor júnior para contribuir em times de produto e evoluir em boas práticas, code review e desenvolvimento colaborativo.',
+      'Uma vaga de desenvolvedor júnior, CLT ou PJ, remota, para contribuir em times de produto e evoluir em boas práticas, code review e desenvolvimento colaborativo.',
     about_ai_label: 'Como trabalho com IA',
     about_ai:
       'Uso Claude Code no fluxo diário, para implementação, testes e refatoração. Cada projeto carrega instruções de agente versionadas no repositório, com travas como exigir backup do banco antes de qualquer mudança que toque produção, e mantenho um catálogo dos padrões de defeito que já encontrei, lido antes de escrever código. Todo código gerado passa por revisão crítica antes do commit.',
@@ -116,17 +116,17 @@ export const translations = {
 
     // --- Hero ---
     hero_role: 'Full Stack Developer',
-    hero_tagline: 'Looking for my first opportunity as a developer.',
+    hero_tagline: 'Three freelance projects in production. Looking for a remote junior role.',
     hero_cta_projects: 'View projects',
     hero_cta_cv: 'Download CV',
 
     // --- Professional Summary ---
     about_title: 'Professional Summary',
     about_bio:
-      'Full Stack Developer focused on TypeScript, React/Next.js and Node.js, with hands-on experience building complete applications, from database modeling to production deployment. As a freelancer, I have delivered three projects in production for the same client, working with end-to-end type-safety (tRPC + Zod), serverless databases, LLM APIs, automated testing with Vitest, and self-managed infrastructure (Vercel, Docker on a Linux VM).',
+      'Full Stack Developer focused on TypeScript, React/Next.js and Node.js, with hands-on experience building complete applications, from database modeling to production deployment. As a freelancer, I have delivered three projects in production for the same client, working with end-to-end type-safety (tRPC + Zod), serverless databases, LLM APIs, automated testing with Vitest, and self-managed infrastructure (Vercel, Docker on a Linux VM). I also hold a law degree, which helps me gather requirements and understand legal, financial and regulated products.',
     about_seeking_label: "What I'm looking for",
     about_seeking:
-      'My first opportunity as a junior developer, to contribute to product teams and grow in best practices, code review, and collaborative development.',
+      'A remote junior developer role, to contribute to product teams and grow in best practices, code review, and collaborative development.',
     about_ai_label: 'How I work with AI',
     about_ai:
       'I use Claude Code daily, for implementation, tests and refactoring. Every project carries versioned agent instructions in the repository, including guardrails such as requiring a database backup before anything that touches production, and I keep a catalogue of the defect patterns I have already hit, read before writing code. Every generated line goes through critical review before it is committed.',
