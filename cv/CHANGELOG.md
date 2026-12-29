@@ -7,8 +7,8 @@ Cada entrada responde três coisas: **o que mudou**, **de onde veio a informaç�
 (porque toda afirmação do CV tem que sobreviver a "me dá um exemplo") e **o que
 isso exige no site**.
 
-Estado do PDF: **2 páginas**, com cerca de 50pt de folga no fim da página 2 (umas
-4 linhas). O EcoBot começa no fim da página 1: se o texto acima dele crescer uma
+Estado do PDF: **2 páginas**, com cerca de 28pt de folga no fim da página 2 (umas
+2 linhas). O EcoBot começa no fim da página 1: se o texto acima dele crescer uma
 linha, o título se separa dos itens. Conferir a quebra e medir antes de cortar:
 
 ```bash
@@ -78,6 +78,20 @@ eventos visíveis em `/conhecer/calendario` no site no ar e as consultas a
 `/eventos` no log da API, tudo conferido em 2026-12-29.
 
 **No site:** feito em `projects.js` e `experience.js`.
+
+### Direito na formação, data do freelance e vaga buscada
+
+**No CV:** entrou o Bacharelado em Direito (FAC, 2015 a 2021) na Formação. O
+freelance passou de "atual" para "jan. 2026 até o momento". No Resumo, "minha
+primeira oportunidade" deu lugar à vaga buscada: júnior, CLT ou PJ, remota.
+
+**De onde veio:** os PRs #2 e #3 do site, escritos a partir do que o Artur informou
+(a data do freelance é a mesma do LinkedIn).
+
+**Deixado de fora:** a menção a Direito no Resumo. O PR #3 a tirou do site e a
+deixou só na formação, e o CV segue a mesma decisão.
+
+**No site:** já estava feito, em `experience.js`, `translations.js` e `index.html`.
 
 ---
 

@@ -11,13 +11,13 @@ Portfólio: https://arturnery.vercel.app
 
 ## Resumo Profissional
 
-Desenvolvedor Full Stack com foco em TypeScript, React/Next.js e Node.js, com experiência prática construindo aplicações completas, da modelagem do banco ao deploy em produção. Como freelancer, entreguei três projetos em produção para o mesmo cliente, trabalhando com type-safety end-to-end (tRPC + Zod), bancos serverless, APIs de LLM, testes automatizados com Vitest e infraestrutura própria (Vercel, Docker em VM Linux). Busco minha primeira oportunidade como desenvolvedor júnior, para contribuir em times de produto e evoluir em boas práticas, code review e desenvolvimento colaborativo.
+Desenvolvedor Full Stack com foco em TypeScript, React/Next.js e Node.js, com experiência prática construindo aplicações completas, da modelagem do banco ao deploy em produção. Como freelancer, entreguei três projetos em produção para o mesmo cliente, trabalhando com type-safety end-to-end (tRPC + Zod), bancos serverless, APIs de LLM, testes automatizados com Vitest e infraestrutura própria (Vercel, Docker em VM Linux). Busco uma vaga de desenvolvedor júnior, CLT ou PJ, remota, para contribuir em times de produto e evoluir em boas práticas, code review e desenvolvimento colaborativo.
 
 ---
 
 ## Experiência
 
-### Desenvolvedor Full Stack Freelancer (atual)
+### Desenvolvedor Full Stack Freelancer (jan. 2026 até o momento)
 
 Cliente recorrente: **Level Cripto**. Três projetos entregues para o mesmo cliente, todos em produção e em evolução contínua: a plataforma multiusuário da comunidade, a landing page da plataforma e um bot de calendário econômico com API.
 
@@ -81,6 +81,8 @@ Demo: https://foodexplorerrs.netlify.app · Repositório: https://github.com/art
 **Pós-graduação em Desenvolvimento Full Stack, Descomplica.** Em andamento.
 
 **Tecnólogo em Análise e Desenvolvimento de Sistemas, Descomplica.** Conclusão: 2025
+
+**Bacharelado em Direito, Faculdade Arquidiocesana de Curvelo (FAC).** 2015 a 2021
 
 ---
 
