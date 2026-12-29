@@ -46,6 +46,28 @@ somam nos 855, que são só de Vitest.
 `npm run cv` passou a salvar também em `CV-ATT/`, com a data no nome. A pasta fica
 fora do git.
 
+### Level Pro: painel de dados econômicos e números novos
+
+**No CV:** entrou o bullet do painel de 22 indicadores (a leitura é regra fixa, não
+IA). A IA passou de quatro para seis fluxos (entraram a agenda por frase e o resumo
+econômico). Testes de 651 para 728, tabelas de 31 para 32, total em Vitest de 855
+para 932. Os 8 testes de Playwright agora aparecem como mensais no CI: eles não
+rodam a cada push desde que falhavam sem defeito em máquina lenta.
+
+**Cortado para caber em 2 páginas:** o bullet do frontend da landing page (React 19,
+Vite, Tailwind, Radix), que só repetia a linha de Habilidades.
+
+**De onde veio:** `npx vitest run` (728) e `pgTable(` em `db/schema.ts` (32), em
+2026-12-29; os 22 indicadores em `lib/indicadores.ts`; a frequência do E2E em
+`.github/workflows/ci.yml`. O 932 soma 728 + 49 + 155: os dois últimos vêm da
+conferência de 2026-12-23 e não foram rodados de novo.
+
+**Deixado de fora:** a busca na blockchain e a amostra pública, por espaço (estão no
+README do case). O nono teste de Playwright, da amostra, porque ainda não rodou.
+
+**No site:** feito em `projects.js` e `experience.js`. **Pendente:** uma captura do
+painel no carrossel do card.
+
 ### EcoBot ligado ao Level Pro
 
 **No CV:** o primeiro bullet do EcoBot troca "entrega o calendário a outros
